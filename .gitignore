@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv*/
+build/
+dist/
+*.exe
+*.lnk
+.env
+.env.*
+!.env.example
+SmartDataCleanerStudio-GitHub.zip
+SmartDataCleanerStudio-Source.zip
